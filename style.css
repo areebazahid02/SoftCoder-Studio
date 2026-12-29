@@ -25,7 +25,7 @@ body{
     flex-direction: column;
 }
 .container{
-    padding:10px 10% ;
+    padding:10px 5% ;
     flex: 1;
 }
 .logo{
@@ -373,7 +373,7 @@ nav ul li a:hover::after{
 /*--Project div section ---*/
 /* Project Section */
 #projects{
-    padding:50px 0;
+    padding:20px 0;
 }
 #projects h1{
   padding: 40px 0;
@@ -385,31 +385,46 @@ nav ul li a:hover::after{
 
 .project-list{
     display:flex;
+    flex-direction: row;
     justify-content:center;
     flex-wrap:wrap;
     gap:30px;
 }
 
-.project-card{
-    width:550px;
+   .project-card{
+    width:400px;
     padding:20px;
     border-radius:15px;
     box-shadow:0 0 15px #ccc;
 }
 
+
 .project-images{
+    width:100%;
+    height:220px;
     display:flex;
-    align-items:center;
     justify-content:center;
-    gap:15px;
-    margin-bottom:20px;
+    align-items:center;
+    overflow:hidden;
+    border-radius:15px;
+    background:#111;
 }
 
-.desktop-view{
+/* Madras Tailor website screenshot */
+.project-card:first-child .project-images img{
     width:100%;
-    height:250px;
+    height:100%;
     object-fit:cover;
-    border-radius:10px;
+    border-radius:15px;
+}
+
+/* Data Science & AI thumbnails */
+.project-card:nth-child(2) .project-images img,
+.project-card:nth-child(3) .project-images img{
+    width:100%;
+    height:100%;
+    object-fit:contain;
+    border-radius:15px;
 }
 .mobile-view{
   display: none;
